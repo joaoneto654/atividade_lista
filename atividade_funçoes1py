@@ -1,0 +1,34 @@
+
+def calcular_area_circulo():
+    r=float(input("insira o numero"))
+    return(3.14*(r**2))
+
+def calcular_area_triangulo():
+    h=float(input("insira o altura"))
+    b=float(input("insira o base"))
+    return((b*h)/2)
+
+def calcular_area_retangulo():
+    altura=float(input("insira o altura"))
+    base=float(input("insira o base"))
+    return(base*altura)
+
+
+
+print('-'*20)
+print('calculo dass areas de figuras geometricas')
+print("1.circulo")
+print("2.triangulo")
+print("3.retangulo")
+print("qual figura deseja calcular a area:")
+print('-'*20)
+
+figura= int(input("qual figura deseja? "))
+if figura==1:
+    print(calcular_area_circulo())
+elif figura==2:
+    print(calcular_area_triangulo())
+elif figura==3:
+    print(calcular_area_retangulo())
+else:
+    print("insira uma figura valida")
